@@ -16,18 +16,9 @@ a:hover,
 a:active {
   outline: 0;
 }
-img {
-  /* Responsive images (ensure images don't scale beyond their parents) */
 
-  max-width: 100%;
-  /* Part 1: Set a maximum relative to the parent */
+/* img class styles added in responsive-img class in zulip.css */
 
-  height: auto;
-  /* Part 2: Scale the height according to the width, otherwise you get stretching */
-
-  vertical-align: middle;
-  border: 0;
-}
 button {
   -webkit-appearance: button;
 }
